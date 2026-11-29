@@ -172,7 +172,7 @@ static size_t escape_str(const char *unescaped_str, char *str, size_t s) {
     size_t i = 0;
     char c;
     while (i < s && (c = unescaped_str[i])) {
-        if ((c >= 0 && (c < 0x1f || c == 0x7f)) ||
+        if ((c >= 0 && (c <= 0x1f || c == 0x7f)) ||
             (c == '\\' && isdigit(unescaped_str[i+1])
                        && isdigit(unescaped_str[i+2])
                        && isdigit(unescaped_str[i+3])

@@ -1,6 +1,7 @@
 2026-11-29 Hannes von Haugwitz <hannes@vonhaugwitz.com>
 	* Fix escaping of unit separator character (thanks
 	  to Rajesh Pangare for reporting this issue)
+	* Drop storage/IO fields from stat_cmp function (closes: #232)
 
 2026-10-18 Hannes von Haugwitz <hannes@vonhaugwitz.com>
 	* Always treat regexes and file names as single byte sequences

@@ -109,8 +109,6 @@ int stat_cmp(struct stat* f1,struct stat* f2, bool growing) {
 	  stat_growing_cmp_helper(st_size,attr_size)|
 	  stat_growing_cmp_helper(st_mtime,attr_mtime)|
 	  stat_growing_cmp_helper(st_ctime,attr_ctime)|
-	  stat_growing_cmp_helper(st_blocks,attr_bcount)|
-	  stat_cmp_helper(st_blksize,attr_bsize)|
 	  stat_cmp_helper(st_rdev,attr_rdev)|
 	  stat_cmp_helper(st_gid,attr_gid)|
 	  stat_cmp_helper(st_uid,attr_uid)|

@@ -2,6 +2,7 @@
 	* Fix escaping of unit separator character (thanks
 	  to Rajesh Pangare for reporting this issue)
 	* Drop storage/IO fields from stat_cmp function (closes: #232)
+	* Explicitly document combined exit statuses in aide.1 (closes: #230)
 
 2026-10-18 Hannes von Haugwitz <hannes@vonhaugwitz.com>
 	* Always treat regexes and file names as single byte sequences

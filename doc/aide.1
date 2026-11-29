@@ -120,9 +120,19 @@ command was requested, in which case the exit status is defined as:
 .IP "2 * (removed files reported?) +"
 .IP "4 * (changed files reported?)"
 .PP
-Since those three cases can occur together, the respective error codes
-are added. For example, if there are new files and removed files reported,
-the exit status will be 1 + 2 = 3.
+Since those three cases can occur together, the respective error codes are
+added (e.g. if there are new files and removed files reported, the exit status
+will be 1 + 2 = 3).
+.PP
+In the above modes the possible return codes are:
+.IP "0 no detected differences"
+.IP "1 new files reported"
+.IP "2 removed files reported"
+.IP "3 new and removed files reported"
+.IP "4 changed files reported"
+.IP "5 new and changed files reported"
+.IP "6 removed and changed files reported"
+.IP "7 new, removed and changed files reported"
 .PP
 Additionally, the following exit codes are defined for generic error
 conditions:

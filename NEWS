@@ -1,3 +1,8 @@
+Version 0.19.6 (UNRELEASED)
+    * Fix escaping of unit separator character
+    * Drop storage/IO fields from stat_cmp function
+    * Explicitly document combined exit statuses in aide.1
+
 Version 0.19.5 (2026-10-21)
     * Security bug fixes
       - Use memcmp to compare hashsum byte sequences

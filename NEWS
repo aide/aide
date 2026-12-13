@@ -1,4 +1,4 @@
-Version 0.19.6 (UNRELEASED)
+Version 0.19.6 (2026-12-13)
     * Fix escaping of unit separator character
     * Drop storage/IO fields from stat_cmp function
     * Explicitly document combined exit statuses in aide.1
